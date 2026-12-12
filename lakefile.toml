@@ -1,0 +1,5 @@
+name = "doubao-nobel-electron-edm-acme-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
